@@ -99,3 +99,4 @@ dialog button{position:fixed;right:16px;top:16px;background:white;color:var(--in
 #order .btn{font-family:inherit}
 #order small{color:#555;overflow-wrap:anywhere}
 @media(max-width:760px){#order{flex-direction:column}#order form{gap:16px}#order .btn{height:48px}}
+#order small a{text-decoration:underline;text-underline-offset:2px}
