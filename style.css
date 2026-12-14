@@ -37,10 +37,10 @@ html{scroll-behavior:smooth;scroll-padding-top:12px}
 .poster:after{content:'';position:absolute;bottom:var(--pad);left:var(--pad);height:var(--arrow);width:var(--arrow);background:url(assets/18.svg) center/contain no-repeat;transform:rotate(135deg);transition:translate .25s}
 #works{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));grid-auto-rows:min(8vw,152px);gap:10px;margin-top:12px}
 .tile{grid-column:span var(--w);grid-row:span var(--h);background:#d3d3d3;cursor:zoom-in}
-.tile:nth-child(4),.tile:nth-child(12){background:#222}
-.tile:nth-child(5) img{image-rendering:pixelated}
-.tile:nth-child(9) img{object-position:30% center}
-.tile:nth-child(10) img{object-position:24% center}
+.tile:nth-child(3),.tile:nth-child(8){background:#222}
+.tile:nth-child(4) img{image-rendering:pixelated}
+.tile:nth-child(2) img{object-position:30% center}
+.tile:nth-child(6) img{object-position:50% 40%}
 @media(hover:hover){.tile:hover img{transform:scale(1.035)}.poster:hover:after{translate:0 5px}}
 .tile:focus-visible,.poster:focus-visible{outline-offset:2px}
 html:has(dialog[open]){overflow:hidden}
@@ -77,17 +77,12 @@ dialog button{position:fixed;right:16px;top:16px;background:white;color:var(--in
  .info{padding:16px;gap:32px}
  #works{gap:6px;grid-template-columns:repeat(6,1fr);grid-auto-rows:14vw}
  .tile{border-radius:16px;grid-column:span 3;grid-row:span 3}
- .tile:nth-child(1),.tile:nth-child(6),.tile:nth-child(8),.tile:nth-child(12){grid-column:span 6;grid-row:span 4}
- .tile:nth-child(2){grid-column:span 3;grid-row:span 4}
- .tile:nth-child(3){grid-row:span 4}
- .tile:nth-child(4) img{object-position:16% center}
- .tile:nth-child(6){grid-row:span 3}
- .tile:nth-child(7){grid-column:span 6;grid-row:span 5}
- .tile:nth-child(9){grid-column:span 2;grid-row:span 3}
- .tile:nth-child(10){grid-column:span 4;grid-row:span 3}
- .tile:nth-child(11){grid-column:span 2;grid-row:span 4}
- .tile:nth-child(12){grid-column:span 4}
- .tile:nth-child(13){grid-column:span 6;grid-row:span 4}
+ .tile:nth-child(1),.tile:nth-child(6),.tile:nth-child(7),.tile:nth-child(8){grid-column:span 6;grid-row:span 4}
+ .tile:nth-child(2){grid-column:span 2}
+ .tile:nth-child(3){grid-column:span 4}
+ .tile:nth-child(3) img{object-position:20% center}
+ .tile:nth-child(4){grid-column:span 3}
+ .tile:nth-child(5){grid-column:span 3}
  .links{grid-template-columns:1fr;gap:24px;margin-bottom:32px;font-size:24px}
  .links small{order:3}
  .social{display:flex;gap:8px;order:2}
