@@ -6,8 +6,8 @@
 <title>Scale — Креативное агентство</title>
 <link rel="icon" href="assets/16.svg">
 <link rel="preload" href="assets/inter.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="style.css?v=7">
-<script defer src="site.js?v=4"></script>
+<link rel="stylesheet" href="style.css?v=8">
+<script defer src="site.js?v=5"></script>
 </head>
 <body id="home">
 <header>
@@ -60,12 +60,15 @@
 <h2 id="order-title">Обсудим проект?</h2>
 <p>Можно написать напрямую<br><a href="mailto:SCALE-01@yandex.ru">SCALE-01@yandex.ru</a> или <a href="https://t.me/scaleagency">в Telegram</a></p>
 </div>
-<form action="mailto:SCALE-01@yandex.ru" method="post" enctype="text/plain">
+<form action="https://formsubmit.co/SCALE-01@yandex.ru" method="post">
+<input type="hidden" name="_subject" value="Новая заявка на проект — Scale">
+<input type="hidden" name="_template" value="table">
+<input type="text" name="_honey" hidden tabindex="-1" autocomplete="off">
 <label>Как к вам обращаться?<input name="name" autocomplete="name" placeholder="Имя" required maxlength="80" pattern=".*\S.*"></label>
 <label>Куда ответить?<input name="contact" placeholder="Почта или @telegram" required maxlength="150" pattern=".*\S.*"></label>
 <label>Расскажите о проекте<textarea name="project" placeholder="Что нужно сделать и в какие сроки?" rows="4" required maxlength="800"></textarea></label>
-<button class="btn" type="submit">Открыть письмо</button>
-<small role="status">Откроется почтовое приложение. Отправьте письмо в нём.</small>
+<button class="btn" type="submit">Отправить заявку</button>
+<small role="status">Заявку доставит FormSubmit. Если форма не откроется, напишите <a href="mailto:SCALE-01@yandex.ru">на почту</a>.</small>
 </form>
 </section>
 </main>
