@@ -88,3 +88,14 @@ dialog button{position:fixed;right:16px;top:16px;background:white;color:var(--in
  .brand img{filter:brightness(.53)}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+#order{margin-top:12px;padding:var(--pad);gap:24px;min-height:0;grid-template-columns:repeat(2,minmax(0,1fr))}
+.brief{display:flex;flex-direction:column;justify-content:space-between;gap:24px}
+.brief a{text-decoration:underline;text-underline-offset:3px}
+.brief a:hover{color:#626269}
+#order form,#order label{display:grid;gap:8px;min-width:0}
+#order form{gap:20px}
+#order input,#order textarea{font:inherit;background:#f3f3f3;color:inherit;width:100%;border:0;border-radius:16px;padding:16px;resize:vertical}
+#order input:focus,#order textarea:focus{outline:2px solid var(--ink)}
+#order .btn{font-family:inherit}
+#order small{color:#555;overflow-wrap:anywhere}
+@media(max-width:760px){#order{flex-direction:column}#order form{gap:16px}#order .btn{height:48px}}
