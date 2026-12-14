@@ -37,9 +37,9 @@ html{scroll-behavior:smooth;scroll-padding-top:12px}
 .poster:after{content:'';position:absolute;bottom:var(--pad);left:var(--pad);height:var(--arrow);width:var(--arrow);background:url(assets/18.svg) center/contain no-repeat;transform:rotate(135deg);transition:translate .25s}
 #works{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));grid-auto-rows:min(8vw,152px);gap:10px;margin-top:12px}
 .tile{grid-column:span var(--w);grid-row:span var(--h);background:#d3d3d3;cursor:zoom-in}
-.tile:nth-child(3),.tile:nth-child(12){background:#222}
+.tile:nth-child(3),.tile[href="assets/2.png"]{background:#222}
 .tile:nth-child(4) img{image-rendering:pixelated}
-.tile:nth-child(11) img{object-position:30% center}
+.tile[href="assets/c1.webp"] img{object-position:30% center}
 .tile:nth-child(6) img{object-position:50% 40%}
 @media(hover:hover){.tile:hover img{transform:scale(1.035)}.poster:hover:after{translate:0 5px}}
 .tile:focus-visible,.poster:focus-visible{outline-offset:2px}
