@@ -6,10 +6,10 @@
 <title>Scale — Креативное агентство</title>
 <link rel="icon" href="assets/16.svg">
 <link rel="preload" href="assets/inter.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="style.css?v=2">
-<script defer src="site.js?v=2"></script>
+<link rel="stylesheet" href="style.css?v=3">
+<script defer src="site.js?v=3"></script>
 </head>
-<body>
+<body id="home">
 <header>
 <div class="bar">
 <a href="#home" aria-label="Scale — главная"><img src="assets/16.svg" width="16" alt=""></a>
@@ -18,15 +18,37 @@
 <a class="btn" href="https://t.me/scaleagency">Заказать</a>
 <button id="toggle" aria-expanded="false" aria-controls="menu" aria-label="Меню"></button>
 </header>
-<main></main>
-<footer>
+<main>
+<section class="card hero">
+<div class="info"><h1>Scale — Креативное агентство полного цикла, которое помогает брендам мыслить шире</h1>
+<a class="btn" href="https://t.me/scaleagency">Заказать работу</a></div>
+<a class="poster" href="#works" aria-label="Перейти к работам"><img src="assets/hero.webp" alt="" fetchpriority="high"></a>
+</section>
+<section id="works" aria-label="Работы">
+<a href="assets/c2.webp" style="--w:8;--h:5" class="tile"><img src="assets/c2.webp" alt="Красный дракон и снежная крепость" loading="eager" decoding="async"></a>
+<a href="assets/12.webp" style="--w:4;--h:5" class="tile"><img src="assets/12.webp" alt="Баскетболист в прыжке" loading="eager" decoding="async"></a>
+<a href="assets/6.webp" style="--w:4;--h:6" class="tile"><img src="assets/6.webp" alt="Голубые стеклянные сферы" loading="lazy" decoding="async"></a>
+<a href="assets/1.png" style="--w:5;--h:3" class="tile"><img src="assets/1.png" alt="Клавиша А и разбитое стекло" loading="lazy" decoding="async"></a>
+<a href="assets/loop.gif" style="--w:3;--h:3" class="tile"><img src="assets/loop.gif" alt="Пиксельная анимация" loading="lazy" decoding="async"></a>
+<a href="assets/8.webp" style="--w:8;--h:3" class="tile"><img src="assets/8.webp" alt="Световая волна" loading="lazy" decoding="async"></a>
+<a href="assets/c0.webp" style="--w:5;--h:5" class="tile"><img src="assets/c0.webp" alt="Интеграции" loading="lazy" decoding="async"></a>
+<a href="assets/14.webp" style="--w:7;--h:5" class="tile"><img src="assets/14.webp" alt="Внедорожник в пустыне" loading="lazy" decoding="async"></a>
+<a href="assets/c1.webp" style="--w:4;--h:5" class="tile"><img src="assets/c1.webp" alt="Силуэт в красном свете" loading="lazy" decoding="async"></a>
+<a href="assets/positive2.webp" style="--w:5;--h:5" class="tile"><img src="assets/positive2.webp" alt="Чёрный кот" loading="lazy" decoding="async"></a>
+<a href="assets/15.webp" style="--w:3;--h:5" class="tile"><img src="assets/15.webp" alt="Ракета на старте" loading="lazy" decoding="async"></a>
+<a href="assets/2.png" style="--w:7;--h:4" class="tile"><img src="assets/2.png" alt="Клавиша Б на рабочем столе" loading="lazy" decoding="async"></a>
+<a href="assets/positive3.webp" style="--w:5;--h:4" class="tile"><img src="assets/positive3.webp" alt="Песочные часы" loading="lazy" decoding="async"></a>
+</section>
+</main>
+<dialog aria-label="Просмотр работы"><img alt=""><button aria-label="Закрыть" autofocus>×</button></dialog>
+<footer id="contacts">
 <div class="links">
 <small>© 2026 Scale</small>
 <div class="social">
 <a href="https://www.behance.net/scale-agency" aria-label="Behance"><span>Behance</span><b aria-hidden="true">Bē</b></a>
 <a href="https://t.me/scaleagency" aria-label="Telegram"><span>Telegram</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 4 2 11.6l5.8 2L17 8l-7.3 7 7.6 5.2c.7.4 1.2.1 1.4-.8L22 5c.2-.8-.2-1.3-1-1z"/></svg></a>
 </div>
-<div class="address"><a href="mailto:info@scale-agency.ru">info@scale-agency.ru</a><a href="tel:+79951567068">+7 995 156-70-68</a></div>
+<div class="address"><a href="mailto:SCALE-01@yandex.ru">SCALE-01@yandex.ru</a><a href="tel:+79951567068">+7 995 156-70-68</a></div>
 </div>
 <a class="brand" href="#home" aria-label="Scale — наверх"><picture><source media="(max-width:760px)" srcset="assets/16.svg"><img src="assets/19.svg" alt="Scale"></picture></a>
 </footer>
