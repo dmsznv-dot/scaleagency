@@ -38,3 +38,11 @@ function restoreLink() {
 }
 window.addEventListener('hashchange',restoreLink)
 restoreLink()
+
+const order = document.querySelector('#order form')
+order.addEventListener('submit', event => {
+  event.preventDefault()
+  const data = new FormData(order)
+  const body = ['Имя: ' + data.get('name'), 'Контакт: ' + data.get('contact'), '', data.get('project')].join('\r\n')
+  location.href = order.action + '?subject=' + encodeURIComponent('Заявка на проект — Scale') + '&body=' + encodeURIComponent(body)
+})
