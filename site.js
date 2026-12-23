@@ -17,18 +17,52 @@ document.addEventListener('keydown', event => {
     toggle.focus()
   }
 })
+const preview = document.querySelector('.video-tile video')
+const player = viewer.querySelector('video')
+const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)')
+let previewVisible = false
+function syncPreview() {
+  if (previewVisible && !reducedMotion.matches && !viewer.open && !document.hidden) {
+    preview.play().catch(() => {})
+  } else {
+    preview.pause()
+  }
+}
+const observer = new IntersectionObserver(([entry]) => {
+  previewVisible = entry.isIntersecting
+  syncPreview()
+}, {threshold: 0.15})
+observer.observe(preview)
+reducedMotion.addEventListener('change', syncPreview)
+document.addEventListener('visibilitychange', syncPreview)
 for (const tile of tiles) {
   tile.onclick = event => {
     if (event.metaKey || event.ctrlKey || event.shiftKey || !viewer.showModal) return
     event.preventDefault()
     const source = tile.querySelector('img')
-    image.alt = source.alt
-    image.src = source.src
+    image.hidden = !source
+    player.hidden = Boolean(source)
+    if (source) {
+      image.alt = source.alt
+      image.src = tile.href
+    } else {
+      player.src = preview.currentSrc || tile.href
+    }
     viewer.showModal()
+    syncPreview()
+    if (!source) player.play().catch(() => {})
   }
 }
-viewer.onclick = () => viewer.close()
-viewer.onclose = () => image.removeAttribute('src')
+viewer.onclick = event => {
+  if (event.target === viewer || event.target === image || event.target.closest('button')) viewer.close()
+}
+viewer.onclose = () => {
+  image.removeAttribute('src')
+  player.pause()
+  player.removeAttribute('src')
+  player.load()
+  syncPreview()
+}
 function restoreLink() {
   const hash = location.hash
   if (hash.startsWith('#case/') || hash.startsWith('#works/')) {
