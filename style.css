@@ -37,10 +37,10 @@ html{scroll-behavior:smooth;scroll-padding-top:12px}
 .poster:after{content:'';position:absolute;bottom:var(--pad);left:var(--pad);height:var(--arrow);width:var(--arrow);background:url(assets/18.svg) center/contain no-repeat;transform:rotate(135deg);transition:translate .25s}
 #works{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));grid-auto-rows:min(8vw,152px);gap:10px;margin-top:12px}
 .tile{grid-column:span var(--w);grid-row:span var(--h);background:#d3d3d3;cursor:zoom-in}
-.tile:nth-child(3),.tile[href="assets/2.png"]{background:#222}
-.tile:nth-child(4) img{image-rendering:pixelated}
+.tile[href="assets/1.webp"],.tile[href="assets/2.webp"]{background:#222}
+.tile[href="assets/loop-animated.webp"] img{image-rendering:pixelated}
 .tile[href="assets/c1.webp"] img{object-position:30% center}
-.tile:nth-child(6) img{object-position:50% 40%}
+.tile[href="assets/positive2.webp"] img{object-position:50% 40%}
 @media(hover:hover){.tile:hover img{transform:scale(1.035)}.poster:hover:after{translate:0 5px}}
 .tile:focus-visible,.poster:focus-visible{outline-offset:2px}
 html:has(dialog[open]){overflow:hidden}
@@ -77,7 +77,7 @@ dialog button{position:fixed;right:16px;top:16px;background:white;color:var(--in
  .info{padding:16px;gap:32px}
  #works{gap:6px;grid-template-columns:repeat(6,1fr);grid-auto-rows:14vw}
  .tile{border-radius:16px;grid-column:span var(--m);grid-row:span var(--n)}
- .tile:nth-child(3) img{object-position:20% center}
+ .tile[href="assets/1.webp"] img{object-position:20% center}
  .links{grid-template-columns:1fr;gap:24px;margin-bottom:32px;font-size:24px}
  .links small{order:3}
  .social{display:flex;gap:8px;order:2}
@@ -101,3 +101,8 @@ dialog button{position:fixed;right:16px;top:16px;background:white;color:var(--in
 @media(max-width:760px){#order{flex-direction:column}#order form{gap:16px}#order .btn{height:48px}}
 #order small a{text-decoration:underline;text-underline-offset:2px}
 .tile.illustration img{object-fit:contain}
+
+.video-tile{background:#151515;cursor:zoom-in}
+.video-tile video{display:block;width:100%;height:100%;object-fit:contain}
+dialog video{display:block;max-width:94vw;max-height:88dvh;border-radius:16px;background:#151515}
+dialog [hidden]{display:none}
