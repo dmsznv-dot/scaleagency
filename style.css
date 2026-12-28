@@ -107,5 +107,5 @@ dialog button{position:fixed;right:16px;top:16px;background:white;color:var(--in
 dialog video{display:block;max-width:94vw;max-height:88dvh;border-radius:16px;background:#151515}
 dialog [hidden]{display:none}
 
-.tile.campaign{background:#151515}
-.tile.campaign img{object-fit:contain;transform:none}
+.tile.campaign{background:transparent}
+.tile.campaign img{width:auto;height:auto;max-width:100%;max-height:100%;margin:auto;border-radius:inherit;object-fit:contain;transform:none}
